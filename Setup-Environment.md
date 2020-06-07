@@ -6,5 +6,7 @@ First we must verify a domain for SES.
 Next verify email addresses. This is completed as a emailed link that is clicked. It verifies that someone has access to the email address. 
 ![Verify Email](https://github.com/donniebryson/LambdaPlay1/blob/master/verify_email.JPG)
 ## Setup lambda function
+Add the lambda function as displayed below.
+
 
 
