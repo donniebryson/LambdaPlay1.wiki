@@ -8,6 +8,8 @@ Next verify email addresses. This is completed as a emailed link that is clicked
 ## Setup lambda function
 Add the lambda function as displayed below.
 ![Setup Lambda](https://github.com/donniebryson/LambdaPlay1/blob/master/setup_function.JPG)
+Setup the timer trigger as below. 
+![Timer Trigger](https://github.com/donniebryson/LambdaPlay1/blob/master/use_timer_trigger.JPG)
 
 
 
