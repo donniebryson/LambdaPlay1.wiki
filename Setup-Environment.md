@@ -7,6 +7,7 @@ Next verify email addresses. This is completed as a emailed link that is clicked
 ![Verify Email](https://github.com/donniebryson/LambdaPlay1/blob/master/verify_email.JPG)
 ## Setup lambda function
 Add the lambda function as displayed below.
+![Setup Lambda](https://github.com/donniebryson/LambdaPlay1/blob/master/setup_function.JPG)
 
 
 
