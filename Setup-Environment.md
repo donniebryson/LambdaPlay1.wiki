@@ -8,8 +8,9 @@ Next verify email addresses. This is completed as a emailed link that is clicked
 ## Setup lambda function
 Add the lambda function as displayed below.
 ![Setup Lambda](https://github.com/donniebryson/LambdaPlay1/blob/master/setup_function.JPG)
-Setup the timer trigger as below. 
+Click CloudWatch Events/EventBridge and setup the timer trigger as below. I named mine GospelMailboxTimer but you can name it whatever you like. 
 ![Timer Trigger](https://github.com/donniebryson/LambdaPlay1/blob/master/use_timer_trigger.JPG)
+
 
 
 
